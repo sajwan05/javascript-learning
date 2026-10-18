@@ -22,3 +22,37 @@ const variable = "property";
 console.log(myObject.variable);
 
 console.log(myObject[variable]);
+
+// objects as a data structure
+
+// first without objects
+
+{
+    const playerOneName = "tim";
+    const playerTwoName = "jenn";
+    const playerOneMarker = "X";
+    const playerTwoMarker = "O";
+}
+
+// now using objects 
+{
+    const playerOne = {
+        name: "tim",
+        marker: "X",
+    };
+
+    const playerTwo = {
+        name: "jenn",
+        marker: "O",
+    };
+
+    console.log(playerOne);
+    console.log(playerTwo);
+
+    function gameOver(winningPlayer){
+        console.log("Congratulations!");
+        console.log(`${winningPlayer.name} (${winningPlayer.marker}) is the winner!`);
+    }
+
+    gameOver(playerOne);
+}
