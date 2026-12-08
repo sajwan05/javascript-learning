@@ -128,3 +128,48 @@ console.log(car.getSummary());
 
     console.log(myObject["obnoxious property"]);
 }
+
+{
+// You can also not use variable with dot notation
+    const variable = "property";
+
+    console.log(myObject.variable);
+
+    console.log(myObject[variable]);
+
+    const secondVar = "obnoxious property";
+
+    console.log(myObject[secondVar]);
+}
+
+// Object as a data structure
+// tic tac toe game first without objects
+
+{
+    const playerOneName = "tim";
+    const playerTwoNmae = "jenn";
+    const playerOneMarker = "X";
+    const playerTwoMarker = "O";
+
+// Now tic tac toe game with objects
+
+    const playerOne = {
+        name: "tim",
+        marker: "X",
+    };
+
+    const playerTwo = {
+        name: "jenn",
+        marker: "O",
+    };
+
+    function gameOver (winningPlayer) {
+        console.log("Congratulations!");
+        console.log(`${winningPlayer.name} (${winningPlayer.marker}) is the winner!`);
+    }
+
+    console.log(gameOver(playerOne));
+
+    console.log(gameOver(playerTwo));
+}
+
