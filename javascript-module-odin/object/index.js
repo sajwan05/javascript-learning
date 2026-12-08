@@ -56,3 +56,75 @@ console.log(myObject[variable]);
 
     gameOver(playerOne);
 }
+
+// objects as design pattern
+
+const car = {
+    make: "Volkswagen",
+    model: "Golf",
+    year: 2026,
+    color: "blue",
+    priceUSD: 40000,
+
+    applyDiscount: function (discountPercentage){
+        const multiplier = 1 - discountPercentage / 100;
+       return this.priceUSD *= multiplier ;
+    },
+
+    getSummary(){
+        return `${this.year} ${this.make} ${this.model} in ${this.color}, priced at $${this.priceUSD} (USD).`;
+    }
+
+};
+
+console.log(car);
+console.log(car.applyDiscount(20));
+console.log(car.getSummary());
+
+{
+    const rps = {
+        playerScore: 0,
+        computerScore: 0,
+        playRound(playerChoice){
+            // Code to play the round, update score if needed, then return the result
+        },
+
+        getWinningPlayer() {
+            // return the player with the most points("player", computer or tie)
+        },
+        reset(){
+            // reset both players' scores to 0
+        },
+    };
+
+    rps.playRound("rock");
+    console.log(rps.playerScore);
+
+    rps.playRound("rock");
+    console.log(rps.computerScore);
+
+    rps.playRound("scissors");
+    console.log(rps.playerScore);
+    console.log(rps.getWinningPlayer());
+    console.log(rps.reset());
+}
+
+{
+    // Object literal syntax
+
+    const myObject = {
+        property: "Value!",
+        otherProperty: 77,
+        "obnoxious property": function(){
+            // do stuff
+        },
+    };
+
+    console.log(myObject.property);
+    console.log(myObject.otherProperty);
+
+    console.log(myObject["property"]);
+    console.log(myObject["otherProperty"]);
+
+    console.log(myObject["obnoxious property"]);
+}
